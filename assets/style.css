@@ -1,0 +1,75 @@
+:root {
+  --bg: #ffffff;
+  --surface: #f4f3fb;
+  --text: #1c1b24;
+  --muted: #55536a;
+  --brand: #5a3fd8;
+  --brand-strong: #4527b8;
+  --border: #d9d6ee;
+  --warn-bg: #fff6e0;
+  --warn-border: #e0a800;
+  --warn-text: #3d2f00;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #121018;
+    --surface: #1c1a26;
+    --text: #ececf4;
+    --muted: #b4b1c9;
+    --brand: #b3a4ff;
+    --brand-strong: #cfc6ff;
+    --border: #38344c;
+    --warn-bg: #2b2410;
+    --warn-border: #c99a00;
+    --warn-text: #ffe9a8;
+  }
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font: 17px/1.65 system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+}
+a { color: var(--brand); text-underline-offset: 3px; }
+a:hover { color: var(--brand-strong); }
+a:focus-visible, .btn:focus-visible { outline: 3px solid var(--brand); outline-offset: 2px; border-radius: 4px; }
+.skip { position: absolute; left: -999px; top: 0; background: var(--brand); color: #fff; padding: .5rem 1rem; }
+.skip:focus { left: 0; z-index: 10; }
+header.site { border-bottom: 1px solid var(--border); background: var(--surface); }
+.wrap { max-width: 860px; margin: 0 auto; padding: 0 1.25rem; }
+header.site .wrap { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: .5rem 1.5rem; padding-top: .9rem; padding-bottom: .9rem; }
+.brand { font-weight: 800; font-size: 1.25rem; color: var(--text); text-decoration: none; }
+nav ul { list-style: none; display: flex; flex-wrap: wrap; gap: .25rem 1.1rem; margin: 0; padding: 0; }
+nav a { text-decoration: none; padding: .25rem 0; display: inline-block; font-weight: 600; }
+nav a[aria-current="page"] { border-bottom: 3px solid var(--brand); }
+main { padding: 2rem 0 3rem; }
+h1 { font-size: 2rem; line-height: 1.2; margin: 0 0 .75rem; }
+h2 { font-size: 1.4rem; margin: 2.25rem 0 .5rem; line-height: 1.3; }
+h3 { font-size: 1.1rem; margin: 1.5rem 0 .25rem; }
+p, li { max-width: 70ch; }
+.lead { font-size: 1.15rem; color: var(--muted); }
+.meta { color: var(--muted); font-size: .95rem; }
+.hero { padding: 1rem 0 .5rem; }
+.cards { display: grid; gap: 1rem; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); padding: 0; list-style: none; margin: 1rem 0; }
+.cards li { background: var(--surface); border: 1px solid var(--border); border-radius: 12px; padding: 1rem 1.1rem; max-width: none; }
+.cards strong { display: block; margin-bottom: .15rem; }
+.note { background: var(--warn-bg); border: 1px solid var(--warn-border); color: var(--warn-text); border-left-width: 6px; border-radius: 8px; padding: .9rem 1.1rem; margin: 1.5rem 0; }
+.note h2, .note h3 { margin-top: 0; color: inherit; }
+.note a { color: inherit; }
+.buttons { display: flex; flex-wrap: wrap; gap: .75rem; margin: 1.25rem 0; }
+.btn { display: inline-block; padding: .7rem 1.2rem; border-radius: 10px; border: 2px solid var(--border); background: var(--surface); color: var(--muted); font-weight: 700; text-decoration: none; }
+.btn[aria-disabled="true"] { cursor: not-allowed; }
+table { border-collapse: collapse; width: 100%; margin: 1rem 0; font-size: .97rem; }
+caption { text-align: left; font-weight: 700; padding-bottom: .4rem; }
+th, td { border: 1px solid var(--border); padding: .55rem .7rem; text-align: left; vertical-align: top; }
+th { background: var(--surface); }
+.table-scroll { overflow-x: auto; }
+details { border: 1px solid var(--border); border-radius: 10px; padding: .6rem 1rem; margin: .6rem 0; background: var(--surface); }
+summary { cursor: pointer; font-weight: 700; }
+address { font-style: normal; background: var(--surface); border: 1px solid var(--border); border-radius: 10px; padding: .9rem 1.1rem; }
+footer.site { border-top: 1px solid var(--border); background: var(--surface); padding: 1.5rem 0; color: var(--muted); font-size: .95rem; }
+footer.site ul { list-style: none; display: flex; flex-wrap: wrap; gap: .25rem 1rem; padding: 0; margin: .5rem 0; }
+@media (max-width: 520px) { body { font-size: 16px; } h1 { font-size: 1.6rem; } }
+@media (prefers-reduced-motion: reduce) { * { scroll-behavior: auto !important; } }

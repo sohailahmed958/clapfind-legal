@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ClapFind Support and FAQ</title>
+<meta name="description" content="Get help with ClapFind: FAQ, troubleshooting and contact details.">
+<meta name="color-scheme" content="light dark">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site">
+<div class="wrap">
+<a class="brand" href="index.html">ClapFind</a>
+<nav aria-label="Main"><ul><li><a href="index.html">Home</a></li><li><a href="how-to-use.html">How to use</a></li><li><a href="support.html" aria-current="page">Support</a></li><li><a href="privacy.html">Privacy Policy</a></li><li><a href="terms.html">Terms of Use</a></li></ul></nav>
+</div>
+</header>
+<main id="main">
+<div class="wrap">
+<h1>ClapFind Support</h1>
+<address><strong>HAMZA LLC</strong><br>14300 W Bell Rd, Surprise, AZ 85374-9755, United States<br>Email: <a href="mailto:support@hamzallc.us">support@hamzallc.us</a><br>Website: <a href="https://hamzallc.us/">hamzallc.us</a></address>
+<p>We usually respond within 2&ndash;3 business days. Please tell us your phone model, Android or iOS version, and what happened.</p>
+
+<h2>Frequently asked questions</h2>
+<details open><summary>How do I set up ClapFind?</summary><p>Open ClapFind, allow microphone access, choose how many claps ring the alarm and a sensitivity, then tap <strong>Start Listening</strong>. See <a href="how-to-use.html">How to use</a> for the full steps.</p></details>
+<details><summary>Why does ClapFind need microphone permission?</summary><p>It listens for claps. Without the microphone it cannot hear you. The microphone is used for nothing else.</p></details>
+<details><summary>Does ClapFind record my audio?</summary><p>No. ClapFind does not record, store or transmit audio. Sound from the microphone is analysed in real time on your device and discarded immediately. No audio file is ever created. Clap detection uses the YAMNet sound-classification model (an open-source TensorFlow Lite model, Apache-2.0 licence) that is bundled inside the app and runs on your device. No audio is sent to any third-party AI service.</p></details>
+<details><summary>Why doesn&rsquo;t the alarm ring after I force-quit ClapFind on iOS?</summary><p>On iOS, ClapFind listens while the app is open or in the background. If you force-quit ClapFind from the app switcher, iOS stops it and it cannot hear claps until you open it again. This is an Apple platform rule.</p></details>
+<details><summary>Why doesn&rsquo;t the alarm ring after I force-stop ClapFind on Android?</summary><p>On Android, ClapFind keeps listening in the background through a visible notification. If you force-stop ClapFind from Android Settings, Android ends it and it cannot hear claps until you open it again. This is an Android platform rule.</p></details>
+<details><summary>Why doesn&rsquo;t it ring under a blanket, quilt or pillow?</summary><p>A thick cover muffles claps so much that the sound recogniser no longer hears a clap. Two optional features can help, but neither is a guarantee:</p>
+<ul>
+<li><strong>Covered-phone mode</strong> (Clap test &rarr; Claps under a cover): rings on a steady beat of 4 soft claps, about twice a second. It may also ring on another steady, soft beat, such as a ticking clock.</li>
+<li><strong>Teach covered claps</strong>: put the phone under the cover, clap 8 times, then rub and pat the cover 8 times. The app tests itself and honestly reports how well it can tell them apart. It only turns on if the result is at least 85%. With some covers and phones it cannot, and it will say so.</li>
+</ul>
+<p>A very thick cover may be too quiet for any setting. A phone on a table, shelf, in a bag or under a thin cloth works best.</p></details>
+<details><summary>Why does it ring when I don&rsquo;t clap?</summary><p>Some sharp sounds, such as finger snaps, tongue clicks or taps, look like claps to the phone&rsquo;s microphone. Use <strong>2 claps</strong>, lower the sensitivity (Medium or Low), or use <strong>Teach ClapFind your claps</strong> so the app learns your own clap and ignores those sounds. If your result is below 85% the app will say it cannot tell them apart reliably and keep that filter off.</p></details>
+<details><summary>How do I stop the alarm?</summary><p>Tap <strong>Stop alarm and stop listening</strong> on the &ldquo;Here I am!&rdquo; screen, or tap <strong>Stop alarm</strong> in the notification on Android. The alarm also stops by itself if you set an auto-stop timer.</p></details>
+<details><summary>How do I remove my taught claps or uninstall?</summary><p>Open <strong>Settings</strong> (or the Clap test screen) &rarr; <strong>My claps</strong> &rarr; <strong>Forget my claps</strong> (and <strong>Forget</strong> under Claps under a cover). Uninstalling ClapFind removes everything it stored on your phone.</p></details>
+<details><summary>ClapFind is not working. What should I try?</summary><p>See the troubleshooting table below.</p></details>
+
+<h2>Troubleshooting</h2>
+<div class="table-scroll"><table>
+<caption>Symptoms, likely causes and fixes</caption>
+<thead><tr><th scope="col">Symptom</th><th scope="col">Likely cause</th><th scope="col">Fix</th></tr></thead>
+<tbody>
+<tr><td>Nothing happens when I clap</td><td>Microphone permission denied, or listening is not started</td><td>Allow microphone access in phone Settings, open ClapFind and tap Start Listening. Try the Clap test.</td></tr>
+<tr><td>Some claps are missed</td><td>Sensitivity too low, phone far away or covered</td><td>Use High sensitivity and 2 claps, clap a little louder, or move the phone nearer.</td></tr>
+<tr><td>It rings on talking, snaps or clicks</td><td>Sensitivity too high</td><td>Use Medium or Low, use 2 claps, or run Teach ClapFind your claps.</td></tr>
+<tr><td>It stops listening after a while (Android)</td><td>Battery optimisation, or the app was force-stopped</td><td>Allow ClapFind to run in the background and turn off battery optimisation for it. Do not force-stop it.</td></tr>
+<tr><td>It stopped listening (iOS)</td><td>The app was force-quit from the app switcher</td><td>Open ClapFind again and tap Start Listening. Do not swipe it away.</td></tr>
+<tr><td>The alarm is quiet or silent</td><td>Phone volume, silent mode, Do Not Disturb or headphones</td><td>Raise the alarm volume in ClapFind and the phone, check silent mode and Do Not Disturb, disconnect headphones.</td></tr>
+<tr><td>The &ldquo;Here I am!&rdquo; screen does not open (Android)</td><td>&ldquo;Display over other apps&rdquo; is not allowed</td><td>Allow it from the card in Settings. The alarm still rings without it.</td></tr>
+<tr><td>Under a cover it does not ring</td><td>Cover too thick</td><td>See the covered-phone question above.</td></tr>
+</tbody></table></div>
+<p>Still stuck? Email <a href="mailto:support@hamzallc.us">support@hamzallc.us</a>.</p>
+</div>
+</main>
+<footer class="site">
+<div class="wrap">
+<p><strong>ClapFind</strong> by HAMZA LLC, 14300 W Bell Rd, Surprise, AZ 85374-9755, United States.<br>Contact: <a href="mailto:support@hamzallc.us">support@hamzallc.us</a> &middot; <a href="https://hamzallc.us/">hamzallc.us</a></p>
+<ul><li><a href="index.html">Home</a></li><li><a href="how-to-use.html">How to use</a></li><li><a href="support.html">Support</a></li><li><a href="privacy.html">Privacy Policy</a></li><li><a href="terms.html">Terms of Use</a></li></ul>
+<p>&copy; 2026 HAMZA LLC. All rights reserved.</p>
+</div>
+</footer>
+</body>
+</html>
